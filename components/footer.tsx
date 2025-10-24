@@ -84,7 +84,7 @@ export default function Footer() {
 
         <div className="text-center text-sm text-white/50 flex flex-col items-center gap-2">
           <img src="/logo1.jpg" alt="NILWALA SPICES logo" className="w-20 h-auto" />
-          <p>© 2025 NILWALA SPICES. All Rights Reserved.</p>
+          <p>© 2025 Nimesh H Bandara. All Rights Reserved.</p>
         </div>
       </div>
     </footer>
